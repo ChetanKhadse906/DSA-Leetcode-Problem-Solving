@@ -15,17 +15,27 @@ Example 1:
 
 Input: land = [[1,0,0],[0,1,1],[0,1,1]]
 Output: [[0,0,0,0],[1,1,2,2]]
+
 Explanation:
 The first group has a top left corner at land[0][0] and a bottom right corner at land[0][0].
 The second group has a top left corner at land[1][1] and a bottom right corner at land[2][2].
+
+
 Example 2:
 
+<img width="755" height="756" alt="image" src="https://github.com/user-attachments/assets/b72e97d2-60e1-4d71-a759-30ebb7d1fe44" />
 
 Input: land = [[1,1],[1,1]]
 Output: [[0,0,1,1]]
+
 Explanation:
 The first group has a top left corner at land[0][0] and a bottom right corner at land[1][1].
+
+
 Example 3:
+
+
+<img width="547" height="547" alt="image" src="https://github.com/user-attachments/assets/e59e9893-5125-4ede-99ff-064789af5f31" />
 
 
 Input: land = [[0]]
