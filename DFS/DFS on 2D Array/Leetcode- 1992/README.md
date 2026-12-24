@@ -14,6 +14,8 @@
 
 <p><strong>Example 1:</strong></p>
 
+<img width="788" height="788" alt="image" src="https://github.com/user-attachments/assets/11283b40-b164-40be-8930-4709d5c04043" />
+
 <pre>
 <strong>Input:</strong> land = [[1,0,0],[0,1,1],[0,1,1]]
 <strong>Output:</strong> [[0,0,0,0],[1,1,2,2]]
@@ -24,6 +26,8 @@ The second group has a top left corner at land[1][1] and a bottom right corner a
 
 <p><strong>Example 2:</strong></p>
 
+<img width="755" height="756" alt="image" src="https://github.com/user-attachments/assets/b929638e-0347-4c9f-b190-6ec00133b26d" />
+
 <pre>
 <strong>Input:</strong> land = [[1,1],[1,1]]
 <strong>Output:</strong> [[0,0,1,1]]
@@ -32,6 +36,8 @@ The first group has a top left corner at land[0][0] and a bottom right corner at
 </pre>
 
 <p><strong>Example 3:</strong></p>
+
+<img width="547" height="547" alt="image" src="https://github.com/user-attachments/assets/244a8f45-82e5-4c6b-a056-a84b712de6f7" />
 
 <pre>
 <strong>Input:</strong> land = [[0]]
