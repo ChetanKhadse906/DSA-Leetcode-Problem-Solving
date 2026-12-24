@@ -8,7 +8,8 @@ Return the number of bulbs that are on after n rounds.
 
  
 Example 1:
-![alt text](image.png)
+
+<img width="421" height="321" alt="image" src="https://github.com/user-attachments/assets/82726452-1239-469e-92d9-8929d0eb5459" />
 
 Input: n = 3
 Output: 1
