@@ -1,5 +1,6 @@
 319. Bulb Switcher
 
+
 There are n bulbs that are initially off. You first turn on all the bulbs, then you turn off every second bulb.
 
 On the third round, you toggle every third bulb (turning on if it's off or turning off if it's on). For the ith round, you toggle every i bulb. For the nth round, you only toggle the last bulb.
@@ -7,9 +8,9 @@ On the third round, you toggle every third bulb (turning on if it's off or turni
 Return the number of bulbs that are on after n rounds.
 
  
+
 Example 1:
 
-<img width="421" height="321" alt="image" src="https://github.com/user-attachments/assets/82726452-1239-469e-92d9-8929d0eb5459" />
 
 Input: n = 3
 Output: 1
@@ -29,6 +30,6 @@ Output: 1
  
 
 Constraints:
-
 0 <= n <= 109
+
 
