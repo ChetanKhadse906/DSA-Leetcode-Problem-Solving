@@ -12,6 +12,9 @@
 
 <p><strong>Example 1:</strong></p>
 
+<img width="421" height="321" alt="image" src="https://github.com/user-attachments/assets/1a40321f-c367-4058-aaf6-2b5d29381f97" />
+
+
 <pre>
 <strong>Input:</strong> n = 3
 <strong>Output:</strong> 1
