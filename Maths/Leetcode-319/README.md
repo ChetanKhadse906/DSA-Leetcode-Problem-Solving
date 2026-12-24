@@ -1,35 +1,44 @@
-319. Bulb Switcher
+<h2><a href="https://leetcode.com/problems/bulb-switcher/">319. Bulb Switcher</a></h2>
+<h3>Medium</h3>
+<hr>
 
+<p>There are <code>n</code> bulbs that are initially off. You first turn on all the bulbs, then you turn off every second bulb.</p>
 
-There are n bulbs that are initially off. You first turn on all the bulbs, then you turn off every second bulb.
+<p>On the third round, you toggle every third bulb (turning on if it's off or turning off if it's on). For the <code>i</code><sup>th</sup> round, you toggle every <code>i</code> bulb. For the <code>n</code><sup>th</sup> round, you only toggle the last bulb.</p>
 
-On the third round, you toggle every third bulb (turning on if it's off or turning off if it's on). For the ith round, you toggle every i bulb. For the nth round, you only toggle the last bulb.
+<p>Return <em>the number of bulbs that are on after <code>n</code> rounds</em>.</p>
 
-Return the number of bulbs that are on after n rounds.
+<p>&nbsp;</p>
 
- 
+<p><strong>Example 1:</strong></p>
 
-Example 1:
-
-
-Input: n = 3
-Output: 1
-Explanation: At first, the three bulbs are [off, off, off].
+<pre>
+<strong>Input:</strong> n = 3
+<strong>Output:</strong> 1
+<strong>Explanation:</strong> At first, the three bulbs are [off, off, off].
 After the first round, the three bulbs are [on, on, on].
 After the second round, the three bulbs are [on, off, on].
-After the third round, the three bulbs are [on, off, off]. 
+After the third round, the three bulbs are [on, off, off].
 So you should return 1 because there is only one bulb is on.
-Example 2:
+</pre>
 
-Input: n = 0
-Output: 0
-Example 3:
+<p><strong>Example 2:</strong></p>
 
-Input: n = 1
-Output: 1
- 
+<pre>
+<strong>Input:</strong> n = 0
+<strong>Output:</strong> 0
+</pre>
 
-Constraints:
-0 <= n <= 109
+<p><strong>Example 3:</strong></p>
 
+<pre>
+<strong>Input:</strong> n = 1
+<strong>Output:</strong> 1
+</pre>
 
+<p>&nbsp;</p>
+
+<p><strong>Constraints:</strong></p>
+<ul>
+  <li><code>0 &lt;= n &lt;= 10<sup>9</sup></code></li>
+</ul>
